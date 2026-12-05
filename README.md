@@ -46,5 +46,33 @@ The dataset contains information about students, including gender, parental educ
 ### Project Status
 Week 1 – Completed.
 
+# Week 2 – Data Preprocessing
+
+## Project Overview
+Prepared the Students Performance in Exams dataset for Machine Learning using Python.
+
+## Tasks Completed
+- Identified and handled missing values.
+- Applied One-Hot Encoding to categorical features.
+- Scaled numerical features using StandardScaler.
+- Selected five relevant input features.
+- Split the dataset into 80% training and 20% testing data.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Google Colab
+
+## Dataset
+[Kaggle – Students Performance in Exams](https://www.kaggle.com/datasets/spscientist/students-performance-in-exams)
+
+## Objective
+To understand data cleaning, feature preprocessing, encoding, scaling and train-test splitting before building Machine Learning models.
+
+## Status
+Completed – Yuva Intern Machine Learning Internship (Week 2).
+
 ### Author
 Yashraj Patil
